@@ -4,6 +4,16 @@ Notable changes to `@imqueue/opentelemetry`.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **`@opentelemetry/instrumentation` may be 0.220 or 0.301.** The
+  dependency range is now `^0.220.0 || ^0.301.0`. An application that already
+  has 0.301 (with `@opentelemetry/api` 1.10) shares its copy instead of
+  installing a second, older one beside it. The package's tests pass against
+  0.220.0, 0.301.0 and 0.301.2; nothing in its code changed.
+
 ## [4.0.0] - 2026-08-01
 
 The package is renamed from `@imqueue/opentelemetry-instrumentation-imqueue` to
